@@ -1,2 +1,2 @@
 Welcome to the spring-boot-file wiki!
-* * __1，problems solutions__
+[problems solutions](https://github.com/EricLiu2002/spring-boot-file/wiki/problems-solutions)
